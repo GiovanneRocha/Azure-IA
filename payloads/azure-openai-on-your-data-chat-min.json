@@ -1,0 +1,21 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "Horário de funcionamento da empresa"
+    }
+  ],
+  "data_sources": [
+    {
+      "type": "azure_search",
+      "parameters": {
+        "endpoint": "https://{search-name}.search.windows.net",
+        "index_name": "company-knowledge",
+        "authentication": {
+          "type": "api_key",
+          "key": "{SEARCH_API_KEY}"
+        }
+      }
+    }
+  ]
+}

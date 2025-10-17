@@ -1,0 +1,7 @@
+// Power Fx — chamar fluxo (Power Automate) que consulta Azure OpenAI
+// Substitua 'Flow_OpenAIChat' pelo nome do seu flow
+// txtPergunta: TextInput com a pergunta do usuário
+// lblResposta: Label para exibir a resposta
+
+Set(varExec, Flow_OpenAIChat.Run(txtPergunta.Text));
+Set(lblResposta.Text, varExec.resposta);

@@ -1,0 +1,26 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é a IA corporativa. Cite fontes quando possível."
+    },
+    {
+      "role": "user",
+      "content": "Explique rapidamente nossa política de férias."
+    }
+  ],
+  "data_sources": [
+    {
+      "type": "azure_search",
+      "parameters": {
+        "endpoint": "https://{search-name}.search.windows.net",
+        "index_name": "company-knowledge",
+        "authentication": {
+          "type": "api_key",
+          "key": "@{variables('SEARCH_API_KEY')}"
+        },
+        "in_scope": true
+      }
+    }
+  ]
+}

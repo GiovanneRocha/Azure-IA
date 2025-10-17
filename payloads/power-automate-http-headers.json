@@ -1,0 +1,4 @@
+{
+  "content-type": "application/json",
+  "api-key": "{AZURE_OPENAI_KEY}"
+}

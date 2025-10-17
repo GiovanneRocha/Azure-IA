@@ -1,0 +1,31 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Você é a IA corporativa da empresa. Responda com objetividade e sempre inclua citações de origem quando disponíveis."
+    },
+    {
+      "role": "user",
+      "content": "Quais são os valores da empresa?"
+    }
+  ],
+  "temperature": 0.2,
+  "max_tokens": 800,
+  "data_sources": [
+    {
+      "type": "azure_search",
+      "parameters": {
+        "endpoint": "https://{search-name}.search.windows.net",
+        "index_name": "company-knowledge",
+        "authentication": {
+          "type": "api_key",
+          "key": "{SEARCH_API_KEY}"
+        },
+        "in_scope": true,
+        "query_type": "vector_semantic_hybrid",
+        "strictness": 3,
+        "top_n_documents": 5
+      }
+    }
+  ]
+}
